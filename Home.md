@@ -1,12 +1,18 @@
 # Introduction
-DemoRankBattles is a Pixelmon plugin that allows players to engage in competitive battles, earning ranks and points based on their victories and losses. It features a rank system from Bronze to Challenging, and players can gain or lose points in each battle. The plugin supports customizable arenas, commands, and permissions.
+DemoRankBattles is an exciting Minecraft plugin that allows players to engage in competitive battles in configurable arenas. The plugin not only automatically assigns points to players, but also implements a ranking system that highlights the best fighters.
 
 # Key Features
-Competitive battles between players with automatic point assignment.
-Rank system based on points: Bronze, Silver, Gold, Platinum, Diamond, Challenging.
-Configurable arenas for battles.
-Customizable messages and point values.
-Automatic teleportation of players post-battle.
+Competitive Battles: Players can engage in battles against each other, where points are automatically assigned based on performance.
+
+Point-Based Ranking System: Ranks are Bronze, Silver, Gold, Platinum, Diamond, and Challenger. You can only battle with players who are at a higher or lower rank, thus promoting balanced matchups.
+
+Configurable Arenas: Multiple arenas can be defined for battles, allowing admins to customize the game experience.
+
+Customizable Messages and Point Values: Admins can adjust the messages sent to players and the points awarded or subtracted based on the outcome of battles.
+
+Automatic Teleportation: Upon completion of a battle, players are automatically teleported to their starting location, optimizing the gameplay experience.
+
+Banning Pokémon, Moves, and Items: Admins can ban certain Pokémon, moves, and items, ensuring a fair and balanced battle environment.
 
 # Example of Use
 
