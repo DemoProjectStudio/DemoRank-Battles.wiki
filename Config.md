@@ -58,7 +58,7 @@
     }
   ],
   "clauses": {
-	  "ban_pokemon": "MissingNo", <--- Maintain at least one data in any arena, whether ranked or unranked.
+	  "ban_pokemon": "MissingNo", // Maintain at least one data in any arena, whether ranked or unranked.
 	  "ban_item": "",
 	  "ban_move": "",
 	  "ban_tier": "",
