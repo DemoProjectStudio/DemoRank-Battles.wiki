@@ -1,4 +1,6 @@
-### File: `config\DemoBattleApi\config.json`
+### Files:
+
+## `config\DemoBattleApi\config.json`
 
 ```json
 {
