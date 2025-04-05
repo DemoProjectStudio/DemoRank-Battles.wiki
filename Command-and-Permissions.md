@@ -1,14 +1,13 @@
-| **Command**                       | **Description**                              | **Permission**        |
-|-----------------------------------|----------------------------------------------|-----------------------|
-| `/demorank open`                  | Join an arena for a battle                   | `demorank.use`        |
-| `/demorank top`                  | top 10 best players.                  | `demorank.use`        |
-| `/demorank leave`                 | Leave the current arena                       | `demorank.use`        |
-| `/demorank points`                | Check the player's current rank               | `demorank.use`        |
-| `/demorank points <player>`       | Check a player's current rank                 | `demorank.admin`      |
-| `/demorank reload`                | Reload the plugin's configuration             | `demorank.admin`      |
-| `/demorank poss <1/2>`            | Set the player's position in the arena        | `demorank.admin`      |
-| `/demorank confirm <arena name>`   | Confirm the creation of an arena              | `demorank.admin`      |
-| `/demorank confirm <arena name> [0]`   | Any rank can enter             | `demorank.admin`  |
-| `/demorank confirm <arena name> [1-6]`   | different types of ranges              | `demorank.admin`  |
-| `/demorank delete <arena name>`    | Delete a specified arena                      | `demorank.admin`      |
-| `/demorank seasonresettest`       | Reset the current season for testing          | `demorank.admin`      |
+| **Command**                       | **Description**                              | **Permission**                                                                 |
+|-----------------------------------|----------------------------------------------|---------------------------------------------------------------------------------|
+| `/demoui open`                    | Opens the main battle menu for the player.   | `minecraft.command.demoui.open`, `minecraft.command.demoui`                     |
+| `/demoui reload`                  | Reloads the configuration files for DemoUI.  | `minecraft.command.demoui.reload`, `minecraft.command.demoui`                   |
+| `/demoui createbattle`            | Starts the creation of a new arena.          | `minecraft.command.demoui.createbattle`, `minecraft.command.demoui`             |
+| `/demoui pos1`                    | Registers the first position for the arena.  | `minecraft.command.demoui.pos1`, `minecraft.command.demoui`                     |
+| `/demoui pos2`                    | Registers the second position for the arena. | `minecraft.command.demoui.pos2`, `minecraft.command.demoui`                     |
+| `/demoui confirm <type> <name>`   | Confirms and saves the arena creation.       | `minecraft.command.demoui.confirm`, `minecraft.command.demoui`                  |
+| `/demoui multiple <arenaName>`    | Starts the creation of additional rooms in an existing arena. | `minecraft.command.demoui.multiple`, `minecraft.command.demoui`                 |
+| `/demoui addpos1`                 | Registers the first position for a new room in an arena. | `minecraft.command.demoui.addpos1`, `minecraft.command.demoui`                  |
+| `/demoui addpos2`                 | Registers the second position for a new room in an arena. | `minecraft.command.demoui.addpos2`, `minecraft.command.demoui`                  |
+| `/demoui multiple confirm`        | Confirms and saves the creation of a new room in an arena. | `minecraft.command.demoui.multiple.confirm`, `minecraft.command.demoui`         |
+| `/demoui leave`                   | Allows a player to leave the current arena and return to their previous location. | `minecraft.command.demoui.leave`, `minecraft.command.demoui`                    |
