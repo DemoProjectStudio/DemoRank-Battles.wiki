@@ -1,6 +1,6 @@
 ### Files:
 
-## `config\DemoBattleApi\config.json`
+`config\DemoBattleApi\config.json`
 
 ```json
 {
